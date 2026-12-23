@@ -7,9 +7,9 @@ Deterministic, no network, no randomness: every run writes the same line.
 import os
 
 ENTRY = (
-    "I resolved to cook at home. By January 3 Marco the delivery driver "
-    "was asking after my mother's knee and leaving the fries on top so "
-    "they stay crisp."
+    "I resolved to cook at home. By 7:42 p.m. on January 1, Marco the "
+    "delivery driver knew my order, my gate code, and that the fries "
+    "go on top."
 )
 
 
